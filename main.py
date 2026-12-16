@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "At 1:13 a.m. you told your phone 'just five more minutes,' so at 7:42 "
-    "I'm returning the favor — with interest, and this warm blanket is collecting it."
+    "At 1:13 a.m. you told your phone 'just five more minutes.' "
+    "At 7:42 I'm returning the favor with interest, and the blanket is non-negotiable."
 )
 
 
